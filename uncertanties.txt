@@ -1,0 +1,24 @@
+Inputs
+	Xarray
+		Measurements
+			Wave parameters
+		Uncertainty
+			False
+
+Uncertainty analysis:
+	Trace noise
+		Wave parameters
+	Generated
+		Type A
+	Calculations
+		Covariance eigenvalue decomposition
+			Truncated
+	Correlations
+		real and imaginary of a and b waves and frequency
+		
+Output
+	RME object
+		Trace noise
+			https://github.com/jasperstroud/trace-noise
+		Uncertainty
+			True
